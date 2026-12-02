@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="221" height="38" viewBox="0 0 221 38" role="img" aria-label="Voltar ao português">
-<title>Voltar ao português</title>
-<defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
-<rect x="1" y="1" width="219" height="36" rx="12" fill="#0B1428" stroke="#1D4ED8" stroke-opacity=".8" stroke-width="1.5"/>
-<text x="20" y="24.5" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E2E8F0">Voltar ao português</text>
-<path d="M193 19 H204 M199 13.5 L204.5 19 L199 24.5" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>

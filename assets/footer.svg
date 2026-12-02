@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="70" viewBox="0 0 920 70" role="img" aria-label="o modelo lê, o código decide, o engenheiro assina">
+<title>o modelo lê, o código decide, o engenheiro assina</title>
+<defs>
+  <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#151C25" stroke-width="1"/></pattern>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".18"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+</defs>
+<line x1="0" y1="24" x2="920" y2="24" stroke="#243040"/><circle cx="0" cy="24" r="3" fill="#22D3EE"/><circle cx="92" cy="24" r="1.8" fill="#4B5768"/><circle cx="184" cy="24" r="1.8" fill="#4B5768"/><circle cx="276" cy="24" r="1.8" fill="#4B5768"/><circle cx="368" cy="24" r="1.8" fill="#4B5768"/><circle cx="460" cy="24" r="3" fill="#22D3EE"/><circle cx="552" cy="24" r="1.8" fill="#4B5768"/><circle cx="644" cy="24" r="1.8" fill="#4B5768"/><circle cx="736" cy="24" r="1.8" fill="#4B5768"/><circle cx="828" cy="24" r="1.8" fill="#4B5768"/><circle cx="920" cy="24" r="3" fill="#22D3EE"/><text x="460.0" y="56" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8B98A8">o modelo lê <tspan fill="#4B5768">·</tspan> o código decide <tspan fill="#4B5768">·</tspan> o engenheiro assina</text>
+</svg>

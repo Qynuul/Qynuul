@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="195" height="32" viewBox="0 0 195 32" role="img" aria-label="↑ voltar ao português">
+<title>↑ voltar ao português</title>
+<defs>
+  <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#151C25" stroke-width="1"/></pattern>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".18"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="194" height="31" rx="16" fill="#0F141B" stroke="#243040"/><text x="16" y="20.5" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#8B98A8">↑ voltar ao português</text>
+</svg>
