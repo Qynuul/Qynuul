@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="38" viewBox="0 0 137 38" role="img" aria-label="Destaques">
+<title>Destaques</title>
+<defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<rect x="1" y="1" width="135" height="36" rx="12" fill="url(#ac)" stroke-width="1.5"/>
+<text x="20" y="24.5" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#07101F">Destaques</text>
+<path d="M109 19 H120 M115 13.5 L120.5 19 L115 24.5" fill="none" stroke="#07101F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

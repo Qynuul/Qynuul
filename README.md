@@ -1,12 +1,23 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:2563EB,100:06B6D4&text=Qynuul&fontColor=FFFFFF&fontSize=64&fontAlignY=36&desc=Luis%20Henrique%20%E2%80%A2%20Applied%20AI%20Engineer&descAlignY=58&animation=fadeIn)
+<a name="topo"></a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=LLMs+em+produ%C3%A7%C3%A3o%2C+com+valida%C3%A7%C3%A3o+determin%C3%ADstica;A+IA+l%C3%AA%2C+o+c%C3%B3digo+decide;Evals%2C+testes+e+custo+medido+por+tarefa)](https://github.com/Qynuul/applied-ai-portifoolio)
+<a href="#topo"><img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/lang-pt.svg" height="38" alt="PT · Português"></a>
+<a href="#english"><img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/lang-en.svg" height="38" alt="EN · English"></a>
 
-<sub>🇺🇸 *I ship LLM systems to production: the model reads, the code decides, and everything is tested and measured.*</sub>
+<br><br>
 
-<br>
+<img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/hero.svg" width="920" alt="Qynuul — Luis Henrique, Applied AI Engineer em formação">
+
+<br><br>
+
+<a href="#destaques"><img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/nav-destaques.svg" height="38" alt="Destaques"></a>
+<a href="#stack"><img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/nav-stack.svg" height="38" alt="Stack"></a>
+<a href="#projetos"><img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/nav-projetos.svg" height="38" alt="Projetos"></a>
+<a href="#atividade"><img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/nav-atividade.svg" height="38" alt="Atividade"></a>
+<a href="#contato"><img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/nav-contato.svg" height="38" alt="Contato"></a>
+
+<br><br>
 
 <a href="https://www.linkedin.com/in/luisdevhenrique"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:luiscosta.official@gmail.com"><img src="https://img.shields.io/badge/Gmail-Enviar_e--mail-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -18,9 +29,13 @@
 <img src="https://img.shields.io/badge/testes-79_passando-16A34A?style=flat-square" alt="79 testes">
 <img src="https://img.shields.io/badge/gate_de_alucina%C3%A7%C3%A3o-%E2%89%A4_1%25-2563EB?style=flat-square" alt="Gate de alucinação">
 
+<sub>🇺🇸 *I ship LLM systems to production: the model reads, the code decides, and everything is tested and measured.*</sub>
+
 </div>
 
 ---
+
+<a name="destaques"></a>
 
 ## ⚡ Em destaque
 
@@ -95,6 +110,8 @@ Estudante de Análise e Desenvolvimento de Sistemas (**Unijorge**, conclusão em
 - 📐 A matemática me dá a base para entender *por que* os modelos funcionam; a engenharia me deixa colocá-los no ar
 - 💬 Fale comigo sobre **IA aplicada a negócio, automação e engenharia de dados**
 
+<a name="stack"></a>
+
 ## 🛠️ Stack
 
 <div align="center">
@@ -151,6 +168,8 @@ Estudante de Análise e Desenvolvimento de Sistemas (**Unijorge**, conclusão em
 </tr>
 </table>
 </div>
+
+<a name="projetos"></a>
 
 ## 🚀 Projetos públicos
 
@@ -241,6 +260,8 @@ flowchart LR
 
 </details>
 
+<a name="atividade"></a>
+
 ## 📊 Atividade no GitHub
 
 <div align="center">
@@ -249,6 +270,23 @@ flowchart LR
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Qynuul&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Linguagens">
 
 </div>
+
+<a name="english"></a>
+
+## 🇺🇸 English
+
+<div align="right"><a href="#topo"><img src="https://raw.githubusercontent.com/Qynuul/Qynuul/main/assets/back-pt.svg" height="38" alt="Voltar ao português"></a></div>
+
+I'm an AI/automation intern at an electrical engineering firm (solar PV) in Salvador, Brazil, and I'm building toward an **Applied AI Engineer** career: LLM integration, RAG and agent orchestration, with the model reading and the code deciding.
+
+- 🏗️ **FlowSolar:** from a Planner task to a finished electrical drawing (DXF) in ~1 minute instead of ~25; used by every engineer at the company.
+- 📑 **FlowProcess:** document triage with an LLM + a deterministic rules engine; error rate reaching engineering dropped from ~20% to 0%.
+- 🤖 **FlowCraft:** RPA that issues technical-responsibility records on portals without an API; 1–4 h/day down to ~5 min.
+- ✅ **Evidence you can check:** [public case studies](https://github.com/Qynuul/applied-ai-portifoolio) with sanitized code, 79 tests, an eval harness with a hallucination gate (≤ 1%) and CI. Business figures are internal estimates; cost and latency are measured.
+
+Happy to chat: [LinkedIn](https://www.linkedin.com/in/luisdevhenrique) · [luiscosta.official@gmail.com](mailto:luiscosta.official@gmail.com)
+
+<a name="contato"></a>
 
 ## 🤝 Vamos construir algo?
 

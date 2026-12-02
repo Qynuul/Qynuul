@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-labelledby="t d">
+<title id="t">Qynuul — Luis Henrique, Applied AI Engineer em formação</title>
+<desc id="d">Cartão animado com terminal digitando: o LLM lê, o código decide; testes e evals com gate de alucinação.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1020"/><stop offset="1" stop-color="#0F1D40"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+  <radialGradient id="o1"><stop offset="0" stop-color="#2563EB" stop-opacity=".55"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+  <radialGradient id="o2"><stop offset="0" stop-color="#06B6D4" stop-opacity=".45"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#3B82F6" stroke-opacity=".12"/></pattern>
+  <clipPath id="card"><rect x="1" y="1" width="918" height="358" rx="20"/></clipPath>
+  <clipPath id="c0"><rect x="68" y="225" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.0750;0.2125;0.9550;1.0000" values="0;0;247;247;0"/></rect></clipPath><clipPath id="c1"><rect x="68" y="252" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.2625;0.4750;0.9550;1.0000" values="0;0;355;355;0"/></rect></clipPath><clipPath id="c2"><rect x="68" y="279" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.5375;0.7500;0.9550;1.0000" values="0;0;328;328;0"/></rect></clipPath>
+</defs>
+
+<rect x="1" y="1" width="918" height="358" rx="20" fill="url(#bg)" stroke="url(#bd)" stroke-opacity=".55" stroke-width="2"/>
+<g clip-path="url(#card)">
+  <rect width="920" height="360" fill="url(#grid)"/>
+  <circle cx="780" cy="110" r="190" fill="url(#o1)"><animate attributeName="r" values="170;215;170" dur="9s" repeatCount="indefinite"/><animate attributeName="cx" values="780;740;780" dur="11s" repeatCount="indefinite"/></circle>
+  <circle cx="120" cy="330" r="170" fill="url(#o2)"><animate attributeName="r" values="150;195;150" dur="10s" repeatCount="indefinite"/><animate attributeName="cy" values="330;300;330" dur="12s" repeatCount="indefinite"/></circle>
+  <!-- linha de varredura -->
+  <rect x="0" y="-40" width="920" height="40" fill="#38BDF8" opacity=".05"><animate attributeName="y" values="-40;360" dur="7s" repeatCount="indefinite"/></rect>
+</g>
+<path d="M610 46 L611.6 50.4 L616 52 L611.6 53.6 L610 58 L608.4 53.6 L604 52 L608.4 50.4 Z" fill="#7DD3FC"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.2s" begin="0s" repeatCount="indefinite"/></path><path d="M878 64 L879.6 68.4 L884 70 L879.6 71.6 L878 76 L876.4 71.6 L872 70 L876.4 68.4 Z" fill="#7DD3FC"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></path><path d="M846 294 L847.6 298.4 L852 300 L847.6 301.6 L846 306 L844.4 301.6 L840 300 L844.4 298.4 Z" fill="#7DD3FC"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.8s" begin="1.4s" repeatCount="indefinite"/></path><path d="M640 324 L641.6 328.4 L646 330 L641.6 331.6 L640 336 L638.4 331.6 L634 330 L638.4 328.4 Z" fill="#7DD3FC"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.9s" begin="0.3s" repeatCount="indefinite"/></path><path d="M905 184 L906.6 188.4 L911 190 L906.6 191.6 L905 196 L903.4 191.6 L899 190 L903.4 188.4 Z" fill="#7DD3FC"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.4s" begin="2s" repeatCount="indefinite"/></path>
+
+<!-- cabeçalho -->
+<circle cx="52" cy="40" r="5" fill="#3B82F6"/><circle cx="70" cy="40" r="5" fill="#22D3EE"/><circle cx="88" cy="40" r="5" fill="#475569"/>
+<text x="460" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="3" fill="#7DD3FC" opacity=".85">QYNUUL // APPLIED AI ENGINEERING</text>
+<line x1="48" y1="60" x2="872" y2="60" stroke="#3B82F6" stroke-opacity=".3"/>
+
+<!-- título -->
+<text x="48" y="118" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#F8FAFC">oi, eu sou o <tspan fill="url(#ac)">Luis</tspan></text>
+<text x="48" y="152" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#CBD5E1">Luís Henrique · estagiário de Automação e IA · Salvador, BA</text>
+<text x="48" y="182" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#38BDF8">LLMs em produção, com validação determinística.</text>
+
+<!-- terminal -->
+<rect x="48" y="200" width="560" height="104" rx="12" fill="#070C18" fill-opacity=".85" stroke="#3B82F6" stroke-opacity=".45"/>
+<text x="64" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#64748B">luis@qynuul:~$</text>
+<text x="70" y="243" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#06B6D4" textLength="9" clip-path="url(#c0)">&gt;</text><text x="70" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#06B6D4" textLength="9" clip-path="url(#c1)">&gt;</text><text x="70" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#06B6D4" textLength="9" clip-path="url(#c2)">&gt;</text>
+<text x="70" y="243" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E2E8F0" textLength="243" lengthAdjust="spacing" clip-path="url(#c0)" xml:space="preserve">> o LLM lê, o código decide</text><text x="70" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E2E8F0" textLength="351" lengthAdjust="spacing" clip-path="url(#c1)" xml:space="preserve">> npm test &amp;&amp; pytest      # 79 passando</text><text x="70" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E2E8F0" textLength="324" lengthAdjust="spacing" clip-path="url(#c2)" xml:space="preserve">> evals --gate alucinacao&lt;=1%   # OK</text>
+<g><animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.5;0.5001;0.99;1"/><rect y="229" width="8" height="18" fill="#38BDF8"><animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.0750;0.2125;0.9550;1.0000" values="70;70;313;313;70"/><animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.0750;0.0751;0.2625;0.2626;1.0000" values="0;0;1;1;0;0"/></rect></g><g><animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.5;0.5001;0.99;1"/><rect y="256" width="8" height="18" fill="#38BDF8"><animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.2625;0.4750;0.9550;1.0000" values="70;70;421;421;70"/><animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.2625;0.2626;0.5375;0.5376;1.0000" values="0;0;1;1;0;0"/></rect></g><g><animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.5;0.5001;0.99;1"/><rect y="283" width="8" height="18" fill="#38BDF8"><animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.5375;0.7500;0.9550;1.0000" values="70;70;394;394;70"/><animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.5375;0.5376;0.9550;0.9551;1.0000" values="0;0;1;1;0;0"/></rect></g>
+
+<!-- robô -->
+<g transform="translate(0,0)">
+  <circle cx="760" cy="180" r="102" fill="none" stroke="#38BDF8" stroke-opacity=".35" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0 760 180" to="360 760 180" dur="40s" repeatCount="indefinite"/></circle>
+  <circle cx="760" cy="180" r="84" fill="none" stroke="#2563EB" stroke-opacity=".35" stroke-dasharray="18 10"><animateTransform attributeName="transform" type="rotate" from="360 760 180" to="0 760 180" dur="30s" repeatCount="indefinite"/></circle>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4s" repeatCount="indefinite"/>
+    <line x1="760" y1="116" x2="760" y2="132" stroke="#38BDF8" stroke-width="3"/>
+    <circle cx="760" cy="112" r="6" fill="#22D3EE"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="1.6s" repeatCount="indefinite"/></circle>
+    <rect x="712" y="132" width="96" height="76" rx="16" fill="#111C36" stroke="#38BDF8" stroke-width="2.5"/>
+    <rect x="702" y="158" width="10" height="24" rx="4" fill="#2563EB"/><rect x="808" y="158" width="10" height="24" rx="4" fill="#2563EB"/>
+    <rect x="730" y="153" width="16" height="18" rx="4" fill="#22D3EE"><animate attributeName="height" values="18;18;2;18;18" keyTimes="0;.9;.94;.98;1" dur="4.5s" repeatCount="indefinite"/><animate attributeName="y" values="153;153;161;153;153" keyTimes="0;.9;.94;.98;1" dur="4.5s" repeatCount="indefinite"/></rect>
+    <rect x="774" y="153" width="16" height="18" rx="4" fill="#22D3EE"><animate attributeName="height" values="18;18;2;18;18" keyTimes="0;.9;.94;.98;1" dur="4.5s" repeatCount="indefinite"/><animate attributeName="y" values="153;153;161;153;153" keyTimes="0;.9;.94;.98;1" dur="4.5s" repeatCount="indefinite"/></rect>
+    <path d="M740 191 H780" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round"/>
+    <rect x="722" y="214" width="76" height="42" rx="10" fill="#0B1428" stroke="#2563EB" stroke-width="2"/>
+    <text x="742" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#22D3EE">&gt;_</text>
+    <rect x="768" y="232" width="12" height="3" fill="#38BDF8"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+  </g>
+  <text x="760" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="2" fill="#7DD3FC" opacity=".85">AGENTE / QYNUUL-BOT</text>
+</g>
+
+<text x="48" y="338" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="2" fill="#64748B">FLOWSOLAR · FLOWPROCESS · FLOWCRAFT · ZIPZOP</text>
+<text x="872" y="338" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="2" fill="#64748B">79 TESTES · EVALS · CI</text>
+</svg>
