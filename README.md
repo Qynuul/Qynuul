@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:2563EB,100:06B6D4&text=Qynuul&fontColor=FFFFFF&fontSize=64&fontAlignY=36&desc=Luis%20Henrique%20%E2%80%A2%20Applied%20AI%20Engineer&descAlignY=58&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=LLMs+em+produ%C3%A7%C3%A3o%2C+com+valida%C3%A7%C3%A3o+determin%C3%ADstica;A+IA+l%C3%AA%2C+o+c%C3%B3digo+decide;Evals%2C+testes+e+custo+medido+por+tarefa)](https://github.com/Qynuul/applied-ai-portfolio)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=LLMs+em+produ%C3%A7%C3%A3o%2C+com+valida%C3%A7%C3%A3o+determin%C3%ADstica;A+IA+l%C3%AA%2C+o+c%C3%B3digo+decide;Evals%2C+testes+e+custo+medido+por+tarefa)](https://github.com/Qynuul/applied-ai-portifoolio)
 
 <sub>🇺🇸 *I ship LLM systems to production: the model reads, the code decides, and everything is tested and measured.*</sub>
 
@@ -10,11 +10,11 @@
 
 <a href="https://www.linkedin.com/in/luisdevhenrique"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:luiscosta.official@gmail.com"><img src="https://img.shields.io/badge/Gmail-Enviar_e--mail-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-<a href="https://github.com/Qynuul/applied-ai-portfolio"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Case_studies-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio"></a>
+<a href="https://github.com/Qynuul/applied-ai-portifoolio"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Case_studies-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio"></a>
 
 <br><br>
 
-<a href="https://github.com/Qynuul/applied-ai-portfolio/actions/workflows/ci.yml"><img src="https://github.com/Qynuul/applied-ai-portfolio/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="https://github.com/Qynuul/applied-ai-portifoolio/actions/workflows/ci.yml"><img src="https://github.com/Qynuul/applied-ai-portifoolio/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <img src="https://img.shields.io/badge/testes-79_passando-16A34A?style=flat-square" alt="79 testes">
 <img src="https://img.shields.io/badge/gate_de_alucina%C3%A7%C3%A3o-%E2%89%A4_1%25-2563EB?style=flat-square" alt="Gate de alucinação">
 
@@ -57,14 +57,14 @@ de IA por tarefa (medido)
 </tr>
 </table>
 
-<sub>Tempo e volume são estimativas internas da operação; custo e latência são medidos em produção. O que dá para verificar fica no [portfólio](https://github.com/Qynuul/applied-ai-portfolio): código, 79 testes, evals e CI.</sub>
+<sub>Tempo e volume são estimativas internas da operação; custo e latência são medidos em produção. O que dá para verificar fica no [portfólio](https://github.com/Qynuul/applied-ai-portifoolio): código, 79 testes, evals e CI.</sub>
 
 | Sistema | O que faz | Onde a IA entra |
 |---|---|---|
-| 🏗️ [**FlowSolar**](https://github.com/Qynuul/applied-ai-portfolio/tree/main/03-flowsolar-planta-fv) | Da tarefa no Planner à planta elétrica DXF: lê datasheets, dimensiona strings, proteções e cabos (NBR 5410) e preenche o desenho | Haiku lê o pedido do cliente; Sonnet lê datasheets (com cache) e revisa o projeto. O cálculo é 100% código |
-| 📑 [**FlowProcess**](https://github.com/Qynuul/applied-ai-portfolio/tree/main/01-flowprocess-agente-documental) | Confere o dossiê do cliente, completa campos e move a tarefa para a fila certa | O LLM lê o que é ambíguo (documentos, fotos); um motor de regras valida e decide |
-| 🤖 [**FlowCraft**](https://github.com/Qynuul/applied-ai-portfolio/tree/main/02-flowcraft-rpa-portais) | RPA que emite ART/TRT em portais sem API, com humano no loop para anti-bot | Núcleo em Python, FastAPI e Playwright; LLM só no relatório final |
-| 💬 [**ZipZop**](https://github.com/Qynuul/applied-ai-portfolio/tree/main/04-zipzop-whatsapp) | WhatsApp oficial com consentimento (LGPD) e freio de qualidade do número | Em desenvolvimento |
+| 🏗️ [**FlowSolar**](https://github.com/Qynuul/applied-ai-portifoolio/tree/main/03-flowsolar-planta-fv) | Da tarefa no Planner à planta elétrica DXF: lê datasheets, dimensiona strings, proteções e cabos (NBR 5410) e preenche o desenho | Haiku lê o pedido do cliente; Sonnet lê datasheets (com cache) e revisa o projeto. O cálculo é 100% código |
+| 📑 [**FlowProcess**](https://github.com/Qynuul/applied-ai-portifoolio/tree/main/01-flowprocess-agente-documental) | Confere o dossiê do cliente, completa campos e move a tarefa para a fila certa | O LLM lê o que é ambíguo (documentos, fotos); um motor de regras valida e decide |
+| 🤖 [**FlowCraft**](https://github.com/Qynuul/applied-ai-portifoolio/tree/main/02-flowcraft-rpa-portais) | RPA que emite ART/TRT em portais sem API, com humano no loop para anti-bot | Núcleo em Python, FastAPI e Playwright; LLM só no relatório final |
+| 💬 [**ZipZop**](https://github.com/Qynuul/applied-ai-portifoolio/tree/main/04-zipzop-whatsapp) | WhatsApp oficial com consentimento (LGPD) e freio de qualidade do número | Em desenvolvimento |
 
 **A ideia central:** o LLM nunca decide sozinho. Ele lê o que é ambíguo (PDFs, fotos, texto livre), o código valida o que ele leu, as regras de negócio calculam e decidem, e o engenheiro revisa.
 
@@ -79,7 +79,7 @@ flowchart LR
 
 <div align="center">
 
-[![Ver o portfólio](https://img.shields.io/badge/Ver_case_studies_%E2%86%92_c%C3%B3digo%2C_testes_e_evals-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Qynuul/applied-ai-portfolio)
+[![Ver o portfólio](https://img.shields.io/badge/Ver_case_studies_%E2%86%92_c%C3%B3digo%2C_testes_e_evals-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Qynuul/applied-ai-portifoolio)
 
 <sub>código sanitizado, testes com dados sintéticos, sem dados da empresa</sub>
 
@@ -158,13 +158,13 @@ Estudante de Análise e Desenvolvimento de Sistemas (**Unijorge**, conclusão em
 <tr>
 <td width="50%" valign="top">
 
-### [🧪 Applied AI Portfolio](https://github.com/Qynuul/applied-ai-portfolio)
+### [🧪 Applied AI Portfolio](https://github.com/Qynuul/applied-ai-portifoolio)
 
 Case studies dos sistemas em produção (FlowSolar, FlowProcess, FlowCraft, ZipZop), com **código sanitizado, 79 testes, eval harness e CI**.
 
 `Claude API` `n8n` `Python` `JavaScript` `Evals`
 
-![](https://img.shields.io/github/last-commit/Qynuul/applied-ai-portfolio?style=flat-square&label=%C3%BAltimo%20commit&color=2563EB&labelColor=0F172A)
+![](https://img.shields.io/github/last-commit/Qynuul/applied-ai-portifoolio?style=flat-square&label=%C3%BAltimo%20commit&color=2563EB&labelColor=0F172A)
 
 </td>
 <td width="50%" valign="top">
