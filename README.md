@@ -1,17 +1,22 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:2563EB,100:06B6D4&text=Qynuul&fontColor=FFFFFF&fontSize=64&fontAlignY=36&desc=Luis%20Henrique%20%E2%80%A2%20IA%20Aplicada%20%E2%80%A2%20Agentes%20%E2%80%A2%20Automa%C3%A7%C3%A3o&descAlignY=58&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:2563EB,100:06B6D4&text=Qynuul&fontColor=FFFFFF&fontSize=64&fontAlignY=36&desc=Luis%20Henrique%20%E2%80%A2%20Applied%20AI%20Engineer&descAlignY=58&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Construo+agentes+de+IA+que+rodam+em+produ%C3%A7%C3%A3o;Orquestra%C3%A7%C3%A3o+multiagente%2C+RAG+e+LLMs;Do+prot%C3%B3tipo+ao+deploy%3A+n8n%2C+Python%2C+Java+e+Docker)](https://github.com/Qynuul)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=LLMs+em+produ%C3%A7%C3%A3o%2C+com+valida%C3%A7%C3%A3o+determin%C3%ADstica;A+IA+l%C3%AA%2C+o+c%C3%B3digo+decide;Evals%2C+testes+e+custo+medido+por+tarefa)](https://github.com/Qynuul/applied-ai-portifoolio)
 
-<sub>🇺🇸 *I build AI agents that run in production · multi-agent orchestration, RAG and automation*</sub>
+<sub>🇺🇸 *I ship LLM systems to production: the model reads, the code decides, and everything is tested and measured.*</sub>
 
 <br>
 
 <a href="https://www.linkedin.com/in/luisdevhenrique"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:luiscosta.official@gmail.com"><img src="https://img.shields.io/badge/Gmail-Enviar_e--mail-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-<a href="https://github.com/Qynuul?tab=followers"><img src="https://img.shields.io/github/followers/Qynuul?label=Seguir&style=for-the-badge&logo=github&color=2563EB" alt="Seguidores"></a>
-<a href="https://github.com/Qynuul"><img src="https://komarev.com/ghpvc/?username=Qynuul&label=Visitas&style=for-the-badge&color=06B6D4" alt="Visitas"></a>
+<a href="https://github.com/Qynuul/applied-ai-portifoolio"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Case_studies-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio"></a>
+
+<br><br>
+
+<a href="https://github.com/Qynuul/applied-ai-portifoolio/actions/workflows/ci.yml"><img src="https://github.com/Qynuul/applied-ai-portifoolio/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<img src="https://img.shields.io/badge/testes-79_passando-16A34A?style=flat-square" alt="79 testes">
+<img src="https://img.shields.io/badge/gate_de_alucina%C3%A7%C3%A3o-%E2%89%A4_1%25-2563EB?style=flat-square" alt="Gate de alucinação">
 
 </div>
 
@@ -19,16 +24,16 @@
 
 ## ⚡ Em destaque
 
-Estagiário de **Automação e IA** na **Ideal Tech Brasil** (engenharia elétrica e energia fotovoltaica). Projetei e coloquei em produção uma suíte de automações com agentes de IA que hoje é usada por todos os engenheiros da empresa.
+Estagiário de **Automação e IA** na **Ideal Tech Brasil** (engenharia elétrica e energia fotovoltaica). Projetei e coloquei em produção uma suíte de sistemas com LLMs. O **FlowSolar** é usado por todos os engenheiros da empresa.
 
-<sub>🇺🇸 *AI/automation intern at an electrical engineering firm. I designed and shipped a suite of AI-agent automations now used by every engineer.*</sub>
+<sub>🇺🇸 *AI/automation intern at an electrical engineering firm. I designed and shipped a suite of LLM-powered systems; FlowSolar is used by every engineer in the company.*</sub>
 
 <table>
 <tr>
 <td align="center" width="25%">
 
-### 25 min → 48 s
-geração de cada planta elétrica
+### 25 min → ~1 min
+cada planta elétrica (DXF)
 
 </td>
 <td align="center" width="25%">
@@ -45,67 +50,66 @@ emissão diária de ART/TRT
 </td>
 <td align="center" width="25%">
 
-### ~80 h/mês
-liberadas por engenheiro (estimativa)
+### ≈ US$ 0,05
+de IA por tarefa (medido)
 
 </td>
 </tr>
 </table>
 
-| Sistema | O que faz |
-|---|---|
-| 🏗️ **FlowSolar** | Sistema multiagente que gera plantas elétricas (DXF) a partir dos dados do projeto, com dimensionamento conforme as normas. O engenheiro só revisa. |
-| 📑 **FlowProcess** | Orquestrador que analisa a documentação dos projetos, completa campos faltantes e movimenta as tarefas conforme o resultado. |
-| 🤖 **FlowCraft** | Serviço autônomo de RPA que emite ART/TRT em plataformas sem API. |
-| 💬 **FlowContacts** | Agente de WhatsApp que informa o cliente sobre o andamento do projeto (em desenvolvimento). |
+<sub>Tempo e volume são estimativas internas da operação; custo e latência são medidos em produção. O que dá para verificar fica no [portfólio](https://github.com/Qynuul/applied-ai-portifoolio): código, 79 testes, evals e CI.</sub>
 
-> 🔒 Código privado, de propriedade da empresa. Aqui fica a arquitetura, não os dados.
+| Sistema | O que faz | Onde a IA entra |
+|---|---|---|
+| 🏗️ [**FlowSolar**](https://github.com/Qynuul/applied-ai-portifoolio/tree/main/03-flowsolar-planta-fv) | Da tarefa no Planner à planta elétrica DXF: lê datasheets, dimensiona strings, proteções e cabos (NBR 5410) e preenche o desenho | Haiku lê o pedido do cliente; Sonnet lê datasheets (com cache) e revisa o projeto. O cálculo é 100% código |
+| 📑 [**FlowProcess**](https://github.com/Qynuul/applied-ai-portifoolio/tree/main/01-flowprocess-agente-documental) | Confere o dossiê do cliente, completa campos e move a tarefa para a fila certa | O LLM lê o que é ambíguo (documentos, fotos); um motor de regras valida e decide |
+| 🤖 [**FlowCraft**](https://github.com/Qynuul/applied-ai-portifoolio/tree/main/02-flowcraft-rpa-portais) | RPA que emite ART/TRT em portais sem API, com humano no loop para anti-bot | Núcleo em Python, FastAPI e Playwright; LLM só no relatório final |
+| 💬 [**ZipZop**](https://github.com/Qynuul/applied-ai-portifoolio/tree/main/04-zipzop-whatsapp) | WhatsApp oficial com consentimento (LGPD) e freio de qualidade do número | Em desenvolvimento |
 
-**A ideia central:** o LLM nunca decide sozinho. Regras de negócio validam e dimensionam, agentes checam cada dado, o modelo entra só onde há ambiguidade, e tudo termina em validação determinística.
+**A ideia central:** o LLM nunca decide sozinho. Ele lê o que é ambíguo (PDFs, fotos, texto livre), o código valida o que ele leu, as regras de negócio calculam e decidem, e o engenheiro revisa.
 
 ```mermaid
 flowchart LR
-    A[📂 Dados do projeto] --> B[📐 Regras de negócio<br/>validam e dimensionam]
-    B --> C[🔎 Agentes<br/>validam cada dado]
-    C --> D[🧠 LLM<br/>só nos casos ambíguos]
-    D --> E[✅ Validação<br/>determinística]
-    E --> F[📄 Planta DXF<br/>revisão do engenheiro]
+    A[📂 Documentos e<br/>dados do projeto] --> B[🧠 LLM<br/>lê e extrai JSON]
+    B --> C[🔎 Validação<br/>DV de CPF · física do datasheet<br/>consenso entre fontes]
+    C --> D[📐 Regras de negócio<br/>calculam e decidem]
+    D --> E[🧠 LLM revisor<br/>aponta riscos, não recalcula]
+    E --> F[📄 Planta DXF · tarefa roteada<br/>revisão do engenheiro]
 ```
+
+<div align="center">
+
+[![Ver o portfólio](https://img.shields.io/badge/Ver_case_studies_%E2%86%92_c%C3%B3digo%2C_testes_e_evals-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Qynuul/applied-ai-portifoolio)
+
+<sub>código sanitizado, testes com dados sintéticos, sem dados da empresa</sub>
+
+</div>
 
 ## 👋 Sobre mim
 
-Fundador da **Nexus OS**, estudante de Análise e Desenvolvimento de Sistemas (**Unijorge**, conclusão em 07/2027) e de Licenciatura em Matemática (**IFBA**). Construo a camada de IA aplicada: agentes, RAG, orquestração de modelos e automação de processos, sempre com foco em colocar em produção e medir o resultado.
+Estudante de Análise e Desenvolvimento de Sistemas (**Unijorge**, conclusão em 07/2027) e de Licenciatura em Matemática (**IFBA**). Construo a camada de IA aplicada (agentes, RAG, orquestração de modelos e automação de processos), sempre com foco em colocar em produção e medir o resultado.
 
-<sub>🇺🇸 *Founder of Nexus OS, studying Systems Analysis & Development and Mathematics Education. I build the applied-AI layer: agents, RAG, model orchestration and process automation, always aiming at production and measurable results.*</sub>
+<sub>🇺🇸 *Studying Systems Analysis & Development and Mathematics Education. I build the applied-AI layer: agents, RAG, model orchestration and process automation, always aiming at production and measurable results.*</sub>
 
-- 🔭 Aprofundando em **agentes, RAG e orquestração de LLMs** em produção
+- 🔭 Aprofundando em **evals, agentes e orquestração de LLMs** em produção
 - 📐 A matemática me dá a base para entender *por que* os modelos funcionam; a engenharia me deixa colocá-los no ar
 - 💬 Fale comigo sobre **IA aplicada a negócio, automação e engenharia de dados**
 
 ## 🛠️ Stack
 
-<sub>🇺🇸 *Tech stack*</sub>
-
 <div align="center">
-
-[![Minha stack](https://skillicons.dev/icons?i=python,java,spring,ts,js,postgres,docker,git,github,linux&perline=10)](https://skillicons.dev)
-
-</div>
-
-<br>
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🧠 IA & Agentes
-![Anthropic](https://img.shields.io/badge/Anthropic_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+#### 🧠 IA & LLMs
+![Anthropic](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square)
+![Evals](https://img.shields.io/badge/Evals_%26_guardrails-0F172A?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat-square&logo=databricks&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square)
 ![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Multiagente](https://img.shields.io/badge/Orquestra%C3%A7%C3%A3o_multiagente-2563EB?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -113,10 +117,10 @@ Fundador da **Nexus OS**, estudante de Análise e Desenvolvimento de Sistemas (*
 #### ⚙️ Automação & RPA
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Webhooks](https://img.shields.io/badge/Webhooks_%26_REST-009688?style=flat-square&logo=fastapi&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure_SharePoint_%2F_Planner-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
 </td>
 </tr>
@@ -125,9 +129,8 @@ Fundador da **Nexus OS**, estudante de Análise e Desenvolvimento de Sistemas (*
 
 #### 🧰 Linguagens & Backend
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -135,79 +138,57 @@ Fundador da **Nexus OS**, estudante de Análise e Desenvolvimento de Sistemas (*
 </td>
 <td width="50%" valign="top">
 
-#### 🗄️ Dados & Infra
+#### 🗄️ Dados, Infra & Qualidade
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 </td>
 </tr>
 </table>
-
-## 📊 Atividade no GitHub
-
-<sub>🇺🇸 *GitHub activity*</sub>
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Qynuul&show_icons=true&count_private=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=2563EB&text_color=E2E8F0" alt="Estatísticas">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Qynuul&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Linguagens">
-
-<img src="https://streak-stats.demolab.com?user=Qynuul&hide_border=true&background=0F172A&ring=2563EB&fire=06B6D4&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=94A3B8" alt="Sequência de commits">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Qynuul&bg_color=0F172A&color=94A3B8&line=2563EB&point=38BDF8&area=true&hide_border=true" alt="Gráfico de contribuições">
-
 </div>
 
 ## 🚀 Projetos públicos
-
-<sub>🇺🇸 *Public projects*</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
+### [🧪 Applied AI Portfolio](https://github.com/Qynuul/applied-ai-portifoolio)
+
+Case studies dos sistemas em produção (FlowSolar, FlowProcess, FlowCraft, ZipZop), com **código sanitizado, 79 testes, eval harness e CI**.
+
+`Claude API` `n8n` `Python` `JavaScript` `Evals`
+
+![](https://img.shields.io/github/last-commit/Qynuul/applied-ai-portifoolio?style=flat-square&label=%C3%BAltimo%20commit&color=2563EB&labelColor=0F172A)
+
+</td>
+<td width="50%" valign="top">
+
 ### [🤖 CAIS · Nexus OS](https://github.com/Qynuul/CAIS---NEXUS-OS)
 
-Agente de IA no WhatsApp com **RAG sobre PostgreSQL**, multi-segmento (imobiliário, construção civil, serviços). Operou em produção com clientes reais entre 2025 e 2026.
-
-<sub>🇺🇸 *WhatsApp AI agent with RAG over PostgreSQL. Ran in production with real customers (2025–2026).*</sub>
+Agente de IA no WhatsApp com **RAG sobre PostgreSQL**, multi-segmento (imobiliário, construção civil, serviços). Operou em produção com clientes reais entre 2025 e 2026; encerrado para eu focar na faculdade.
 
 `Java` `Spring` `n8n` `RAG` `PostgreSQL`
 
 ![](https://img.shields.io/github/last-commit/Qynuul/CAIS---NEXUS-OS?style=flat-square&label=%C3%BAltimo%20commit&color=2563EB&labelColor=0F172A)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [⚡ AI-Driver ETL](https://github.com/Qynuul/AI-Driver-ETL)
 
 Extrai dados estruturados de texto livre e classifica **intenção de compra** com Spring AI + OpenAI, automatizando a qualificação de leads.
 
-<sub>🇺🇸 *Extracts structured data from free text and classifies purchase intent to qualify leads.*</sub>
-
 `Java` `Spring Boot` `Spring AI` `PostgreSQL`
 
 ![](https://img.shields.io/github/last-commit/Qynuul/AI-Driver-ETL?style=flat-square&label=%C3%BAltimo%20commit&color=2563EB&labelColor=0F172A)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [🌍 BioCode](https://github.com/Qynuul/bio_code)
-
-Jogo educativo em JavaScript puro que ensina lógica de programação com missões de sustentabilidade (COP30).
-
-<sub>🇺🇸 *Educational game teaching programming logic through sustainability missions.*</sub>
-
-`JavaScript` `HTML5 Canvas` `CSS`
-
-![](https://img.shields.io/github/last-commit/Qynuul/bio_code?style=flat-square&label=%C3%BAltimo%20commit&color=2563EB&labelColor=0F172A)
 
 </td>
 <td width="50%" valign="top">
@@ -215,8 +196,6 @@ Jogo educativo em JavaScript puro que ensina lógica de programação com missõ
 ### [🏦 Bank Account](https://github.com/Qynuul/Bank-Account)
 
 API REST bancária com **Spring Security**, JPA e arquitetura em camadas.
-
-<sub>🇺🇸 *Banking REST API with Spring Security, JPA and a layered architecture.*</sub>
 
 `Java` `Spring Boot` `Spring Security` `JPA`
 
@@ -226,28 +205,23 @@ API REST bancária com **Spring Security**, JPA e arquitetura em camadas.
 </tr>
 </table>
 
+<sub>🇺🇸 *Public projects: production case studies with tests, evals and CI · WhatsApp RAG agent (ran in production 2025–2026) · lead-intent extraction · banking REST API.*</sub>
+
 <details>
 <summary>📦 <b>Mais projetos / More projects</b></summary>
 <br>
 
+- **[BioCode](https://github.com/Qynuul/bio_code)**: jogo educativo em JavaScript puro que ensina lógica de programação com missões de sustentabilidade (COP30).
 - **[ETL-Process](https://github.com/Qynuul/ETL-Process)**: PoC de pipeline ETL com **Spring Batch** para CSV, JSON e XML.
 - **[CSV Processor](https://github.com/Qynuul/CSV-Processor)**: lê, valida e exporta CSV, separando registros válidos de inválidos.
 
 </details>
 
-<div align="center">
+<details>
+<summary>🔍 <b>CAIS · por baixo do capô / Under the hood</b></summary>
+<br>
 
-[![Todos os repositórios](https://img.shields.io/badge/Ver_todos_os_reposit%C3%B3rios-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Qynuul?tab=repositories)
-
-</div>
-
-## 🤖 Nexus OS · CAIS
-
-**Fundador & Engenheiro de IA**
-
-O **CAIS** é um agente de IA autônomo que atendeu clientes pelo **WhatsApp** com respostas personalizadas, usando arquitetura **RAG** sobre uma base própria em PostgreSQL. A mesma base serviu a segmentos diferentes (construtoras, imobiliárias, serviços) trocando apenas a base de conhecimento e as regras. O projeto foi encerrado em 2026 para eu focar na faculdade.
-
-<sub>🇺🇸 *CAIS was an autonomous AI agent serving customers on WhatsApp with RAG over a custom PostgreSQL knowledge base. The same core served different segments by swapping only the knowledge base and rules. Wound down in 2026 to focus on university.*</sub>
+O **CAIS** atendeu clientes pelo **WhatsApp** com respostas personalizadas, usando **RAG** sobre uma base própria em PostgreSQL. A mesma base serviu segmentos diferentes trocando só a base de conhecimento e as regras.
 
 ```mermaid
 flowchart LR
@@ -260,24 +234,27 @@ flowchart LR
     B --> F[💬 Resposta personalizada]
 ```
 
-<details>
-<summary><b>🔍 Ver o que tem por baixo do capô / Under the hood</b></summary>
-<br>
-
 - 🤖 **Roteamento de modelos**: escolha dinâmica entre OpenAI e Gemini Flash por custo, latência e complexidade da requisição
 - 🧠 **RAG**: base de conhecimento segmentada em PostgreSQL para reduzir alucinação
-- ⚙️ **Automação**: fluxos ponta a ponta integrados via **n8n**, com webhooks e APIs REST
-- 🔌 **Backend**: APIs com Java e Spring conectando o agente ao WhatsApp e aos sistemas do cliente
-
-<sub>🇺🇸 *Dynamic model routing · segmented RAG to reduce hallucination · n8n automation · Java/Spring integrations.*</sub>
+- ⚙️ **Automação**: fluxos ponta a ponta via **n8n**, com webhooks e APIs REST
+- 🔌 **Backend**: APIs em Java e Spring ligando o agente ao WhatsApp e aos sistemas do cliente
 
 </details>
 
+## 📊 Atividade no GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Qynuul&show_icons=true&count_private=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=2563EB&text_color=E2E8F0" alt="Estatísticas">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Qynuul&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Linguagens">
+
+</div>
+
 ## 🤝 Vamos construir algo?
 
-Tem um processo que dá para automatizar com IA? Uma vaga em IA aplicada? Uma ideia? Fico feliz em conversar.
+Tem um processo que dá para automatizar com IA? Uma vaga em IA aplicada? Fico feliz em conversar.
 
-<sub>🇺🇸 *Got a process that could be automated with AI? An applied-AI role? An idea? Happy to chat.*</sub>
+<sub>🇺🇸 *Got a process that could be automated with AI? An applied-AI role? Happy to chat.*</sub>
 
 <div align="center">
 
